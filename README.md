@@ -417,6 +417,7 @@ ______________________________________________________________________
 | [VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)       | Essential video processing    | ![Stars](https://img.shields.io/github/stars/Kosinkadink/ComfyUI-VideoHelperSuite?style=social)    |
 | [AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved) | Advanced AnimateDiff features | ![Stars](https://img.shields.io/github/stars/Kosinkadink/ComfyUI-AnimateDiff-Evolved?style=social) |
 | [LivePortraitKJ](https://github.com/kijai/ComfyUI-LivePortraitKJ)                 | Live portrait animation       | ![Stars](https://img.shields.io/github/stars/kijai/ComfyUI-LivePortraitKJ?style=social)            |
+| [Colab Tools](https://github.com/LJMStark/Colab-Tools) | Windows and macOS desktop app for running MiniMax H3 and H3 Flash in ComfyUI on Google Colab, with GPU fallback, Drive output backup, and idle shutdown | ![Stars](https://img.shields.io/github/stars/LJMStark/Colab-Tools?style=social) |
 
 ______________________________________________________________________
 
