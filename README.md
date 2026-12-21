@@ -417,6 +417,7 @@ ______________________________________________________________________
 | [VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)       | Essential video processing    | ![Stars](https://img.shields.io/github/stars/Kosinkadink/ComfyUI-VideoHelperSuite?style=social)    |
 | [AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved) | Advanced AnimateDiff features | ![Stars](https://img.shields.io/github/stars/Kosinkadink/ComfyUI-AnimateDiff-Evolved?style=social) |
 | [LivePortraitKJ](https://github.com/kijai/ComfyUI-LivePortraitKJ)                 | Live portrait animation       | ![Stars](https://img.shields.io/github/stars/kijai/ComfyUI-LivePortraitKJ?style=social)            |
+| [SeedanceComfyUI](https://github.com/AceDataCloud/SeedanceComfyUI) | Submit a hosted Seedance video job or retrieve it by the original task ID; generation is metered. | ![Stars](https://img.shields.io/github/stars/AceDataCloud/SeedanceComfyUI?style=social) |
 
 ______________________________________________________________________
 
