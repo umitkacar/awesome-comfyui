@@ -1118,11 +1118,11 @@ ______________________________________________________________________
 **Features:**
 
 - ✅ ComfyUI installs in one click
-- ✅ L4, L40S or RTX PRO 6000 (24-96 GB VRAM)
+- ✅ L40S, RTX PRO 6000 and larger GPUs (48-270 GB VRAM)
 - ✅ Files and installed apps persist
 - ✅ Per-minute billing, pauses when idle
 
-[Visit Hinode](https://hinode.run)
+[Visit Hinode](https://hinode.sh)
 
 </td>
 </tr>
